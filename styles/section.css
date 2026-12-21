@@ -2,5 +2,22 @@
   img {
     height: 100%;
     object-fit: cover;
-    border-radius: 8px;
+  }
+}
+
+.card {
+  position: relative; 
+  border-radius: 4px;
+  over-flow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    top: 50%;
+    background: linear-gradient(
+      transparent 0%,
+      #020617 100%
+    );
+  }
 }
