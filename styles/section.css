@@ -20,4 +20,33 @@
       #020617 100%
     );
   }
+
+  figcaption {
+    position: absolute;
+    bottom: 0;
+
+    padding: 24px;
+  
+
+  &:has(.text-lg) {
+    padding: 12px;
+  }
+
+    h2{
+      margin-top: 8px;
+    }
+  }
+}
+
+.text-2xl {
+  font: var(--h1);
+}
+.text-xl {
+  font: var(--h2);
+}
+.text-lg {
+  font: var(--h3);
+}
+.text-sm {
+  font: var(--text-sm);
 }
