@@ -1,44 +1,66 @@
+section header {
+  border-top: 1px solid var(--stroke-color);
+  padding-block: 12px 24px;
+  font: var(-text-span);
+
+    a {
+      justify-content: end;  
+      align-items: center;
+      gap: 8px;
+
+      span {
+        background-image: url(../assets/icones/mignifyglass-white.svg);
+        width: 12.5px;
+        height: 12.5px;
+        object-fit: cover;
+      }
+
+      &:hover span {
+        background-image: url(../assets/icones/ArrowRight.svg);
+      }
+    }
+}
+
 #feature {
   img {
     height: 100%;
     object-fit: cover;
   }
-}
 
-.card {
-  position: relative; 
-  border-radius: 4px;
-  over-flow: hidden;
 
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    top: 50%;
-    background: linear-gradient(
-      transparent 0%,
-      #020617 100%
-    );
-  }
+  .card {
+    position: relative; 
+    border-radius: 4px;
+    over-flow: hidden;
 
-  figcaption {
-    position: absolute;
-    bottom: 0;
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      top: 50%;
+      background: linear-gradient(
+        transparent 0%,
+        #020617 100%
+      );
+    }
 
-    padding: 24px;
-  
+    figcaption {
+      position: absolute;
+      bottom: 0;
 
-  &:has(.text-lg) {
-    padding: 12px;
-  }
+      padding: 24px;
+    
 
-    h2{
-      margin-top: 8px;
+    &:has(.text-lg) {
+      padding: 12px;
+    }
+
+      h2{
+        margin-top: 8px;
+      }
     }
   }
-}
-
-.text-2xl {
+  .text-2xl {
   font: var(--h1);
 }
 .text-xl {
@@ -49,4 +71,30 @@
 }
 .text-sm {
   font: var(--text-sm);
+}
+}
+
+#weakly {
+
+  & > div {
+    grid-template-columns: repeat(4, 269px);
+  }
+
+  img {
+    height:160px;
+  }
+
+  figure {
+    position: relative;
+  }
+  
+  .content-tag {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+  }
+  p {
+    margin-top: 8px;
+    font-weight: 800;
+  }
 }
